@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+application-secret.yml
+# Build and dependencies
+node_modules/
+dist/
+build/
+target/
+*.class
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Local settings and logs
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
